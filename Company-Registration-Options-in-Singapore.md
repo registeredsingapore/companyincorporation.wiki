@@ -1,4 +1,4 @@
-`<iframe width="1280" height="694" src="https://www.youtube.com/embed/zcOOC2cHSBY?list=PLGm82oTYZsMVDlWQaMRP8abFbaSZ7LyiK" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+`
 
 
 <p>Singapore has a wonderful popularity as far as business is anxious and the federal government additionally gives well-designed tax exemptions to firms registered with them. Due to this fact, entrepreneurs are shifting to Singapore with business proposals. The Singapore authorities, based on the Singapore Corporations Act, allows any <a href="https://www.jje.sg/corporate-services/company-secretary-corporate-secretary/corporate-secretarial-services.html">JJ & EManagementPteLtd</a> individual above 18 years of age to register a company. Nevertheless, most firms in Singapore are registered as private limited legal responsibility companies. It is because it is a tax environment friendly company body and not one of the shareholders are liable to the company's money owed beyond the share capital they maintain.</p>
